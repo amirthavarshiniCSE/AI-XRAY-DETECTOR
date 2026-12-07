@@ -1,0 +1,17 @@
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: .5rem; background: #fff; padding: .5rem; z-index: 2; }
+.topbar { background: var(--blue); color: #fff; display: flex; flex-wrap: wrap; gap: 1rem;
+  justify-content: space-between; align-items: center; padding: .75rem max(1rem, calc((100% - 68rem) / 2)); }
+.topbar a, .topbar .link { color: #fff; text-decoration: none; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 1.1rem; align-items: center; }
+.topbar nav a.active { border-bottom: 2px solid #fff; }
+.brand { font-weight: 700; font-size: 1.15rem; }
+.container { width: 100%; max-width: 70rem; margin: 0 auto; padding: 1.5rem 1rem; flex: 1; }
+.footer { text-align: center; color: var(--muted); padding: 1rem; font-size: .85rem; }
+.hero { background: linear-gradient(135deg, var(--blue), var(--blue-dark)); color: #fff;
+  border-radius: 14px; padding: 2.5rem 1.5rem; margin-bottom: 1.25rem; }
+.hero .button { background: #fff; color: var(--blue); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem; }
+.narrow { max-width: 28rem; margin-inline: auto; }
+.center { text-align: center; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); }

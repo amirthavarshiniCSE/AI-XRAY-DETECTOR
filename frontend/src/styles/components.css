@@ -1,0 +1,27 @@
+.stat strong { display: block; font-size: 1.8rem; color: var(--blue); }
+.alert { border-radius: 8px; padding: .7rem 1rem; margin-bottom: 1rem; border: 1px solid; text-align: left; }
+.alert ul { margin: .3rem 0 0; }
+.alert.error { background: #fdecec; border-color: #f2b8b8; color: var(--red); }
+.alert.success { background: #e8f6ec; border-color: #b5dfc0; color: #1c6b32; }
+.alert.warning { background: #fff6e0; border-color: #efd28a; color: #6d4c00; }
+.spinner-wrap { display: flex; flex-direction: column; align-items: center; gap: .6rem; padding: 1.5rem; }
+.spinner { width: 2.2rem; height: 2.2rem; border: 4px solid var(--pale); border-top-color: var(--blue);
+  border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 1rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--pale); }
+.muted { color: var(--muted); font-size: .9rem; }
+.badge { display: inline-block; border-radius: 999px; padding: .2rem .75rem; margin: 0 .4rem .4rem 0; background: var(--pale); }
+.badge.flag { background: #fdecec; color: var(--red); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2.5s; } }
+.dialog { border: 1px solid var(--line); border-radius: 12px; max-width: min(26rem, 92vw); padding: 1.25rem; }
+.dialog::backdrop { background: rgb(8 30 52 / 50%); }
+.danger-zone { border-color: #f2b8b8; }
+.toast-region { position: fixed; right: 1rem; bottom: 1rem; z-index: 10; }
+.toast { background: var(--blue-dark); color: #fff; padding: .7rem 1rem; border-radius: 8px; box-shadow: 0 4px 14px rgb(0 0 0 / 25%); }
+.badge.status-pending { background: #fff6e0; color: #6d4c00; }
+.badge.status-confirmed { background: #e8f6ec; color: #1c6b32; }
+.badge.status-rejected { background: #fdecec; color: var(--red); }
+h2 .badge { font-size: .8rem; vertical-align: middle; }

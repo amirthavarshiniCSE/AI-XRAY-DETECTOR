@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+backend/storage/
+backend/ml/model_files/*
+!backend/ml/model_files/README.md
+ml-training/outputs/
+ml-training/nih/
+model_export*
+.env.docker
+kaggle.json
+ml-training.zip

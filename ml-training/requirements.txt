@@ -1,0 +1,8 @@
+# Google Colab already ships most of these; installing is still safe.
+tensorflow>=2.18
+keras>=3.8
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+opencv-python-headless>=4.10
