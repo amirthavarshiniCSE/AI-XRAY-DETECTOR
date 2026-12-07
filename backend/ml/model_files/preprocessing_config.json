@@ -1,0 +1,14 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "rgb",
+  "resize_backend": "tensorflow",
+  "resize_mode": "stretch",
+  "interpolation": "bilinear",
+  "antialias": false,
+  "normalization": {
+    "type": "imagenet"
+  }
+}

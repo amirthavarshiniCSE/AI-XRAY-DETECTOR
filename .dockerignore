@@ -1,0 +1,11 @@
+**/.env
+**/.env.*
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+backend/storage
+backend/tests
+ml-training
+.git

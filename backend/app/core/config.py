@@ -18,6 +18,7 @@ class Settings(BaseSettings):
     storage_dir: str = "storage"
     model_dir: str = "ml/model_files"
     max_upload_mb: int = 10
+    web_dir: str = ""  # built website to serve; empty during development
     app_name: str = "ChestVision AI"
 
     def resolve(self, value: str) -> Path:

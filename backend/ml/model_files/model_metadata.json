@@ -1,0 +1,24 @@
+{
+  "model_name": "ChestX-ray14 densenet121",
+  "model_version": "1.0.0",
+  "task_type": "multilabel",
+  "outputs_are_logits": false,
+  "thresholds": {
+    "Atelectasis": 0.5944978594779968,
+    "Cardiomegaly": 0.40757590532302856,
+    "Effusion": 0.6117191910743713,
+    "Infiltration": 0.48103994131088257,
+    "Mass": 0.2515340745449066,
+    "Nodule": 0.27321285009384155,
+    "Pneumonia": 0.1693756878376007,
+    "Pneumothorax": 0.4714319705963135,
+    "Consolidation": 0.6083148717880249,
+    "Edema": 0.6370662450790405,
+    "Emphysema": 0.13953711092472076,
+    "Fibrosis": 0.04359347000718117,
+    "Pleural_Thickening": 0.24160325527191162,
+    "Hernia": 0.5
+  },
+  "normal_label": null,
+  "gradcam_layer": null
+}

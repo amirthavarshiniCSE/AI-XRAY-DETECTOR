@@ -16,6 +16,7 @@ from .db.mongo import connect
 from .middleware.request_log import add_request_log
 from .middleware.security_headers import add_security_headers
 from .middleware.upload_limit import add_upload_limit
+from .web import mount_website
 
 log = logging.getLogger("chestvision")
 
@@ -48,4 +49,6 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         expose_headers=["Content-Disposition"],
     )
     app.include_router(api_router)
+    if settings.web_dir:
+        mount_website(app, settings.resolve(settings.web_dir))
     return app
